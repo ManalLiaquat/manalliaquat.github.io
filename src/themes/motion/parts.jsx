@@ -1,7 +1,7 @@
 import React, {useEffect, useMemo, useRef, useState} from "react";
 import {
   AnimatePresence,
-  motion,
+  m,
   useReducedMotion,
   useScroll,
   useTransform
@@ -16,12 +16,15 @@ export function FadeIn({
   duration = 0.7,
   x = 0,
   y = 30,
+  // false = slide only. Use it for the LCP element: Chrome doesn't count an
+  // element as painted while its opacity is 0.
+  fade = true,
   className = "",
   children,
   ...rest
 }) {
   const reduced = useReducedMotion();
-  const Tag = useMemo(() => motion.create(as), [as]);
+  const Tag = useMemo(() => m.create(as), [as]);
   if (reduced) {
     const Plain = as;
     return (
@@ -33,7 +36,7 @@ export function FadeIn({
   return (
     <Tag
       className={className}
-      initial={{opacity: 0, x, y}}
+      initial={{opacity: fade ? 0 : 1, x, y}}
       whileInView={{opacity: 1, x: 0, y: 0}}
       viewport={{once: true, margin: "50px", amount: 0}}
       transition={{duration, delay, ease: EASE}}
@@ -102,9 +105,9 @@ function Char({ch, progress, range}) {
   return (
     <span className="char">
       <span className="char-ghost">{ch}</span>
-      <motion.span className="char-live" style={{opacity}}>
+      <m.span className="char-live" style={{opacity}}>
         {ch}
-      </motion.span>
+      </m.span>
     </span>
   );
 }
@@ -220,7 +223,7 @@ export function LinkPreview({item, at}) {
   return (
     <AnimatePresence>
       {item && at && (
-        <motion.div
+        <m.div
           key={item.url}
           className="link-preview"
           aria-hidden="true"
@@ -234,7 +237,7 @@ export function LinkPreview({item, at}) {
         >
           <img src={item.preview} alt="" />
           <span className="link-preview-host">{host}</span>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

@@ -2,7 +2,7 @@
 
 import { useLayoutEffect, useRef, useState } from 'react';
 import {
-  motion,
+  m,
   useAnimationFrame,
   useMotionValue,
   useReducedMotion,
@@ -242,9 +242,9 @@ function VelocityText({
       onPointerCancel={draggable ? handlePointerUp : undefined}
       onClickCapture={draggable ? handleClickCapture : undefined}
     >
-      <motion.div className={scrollerClassName} style={{ x, skewX, scaleY, ...typeStyle, ...scrollerStyle }}>
+      <m.div className={scrollerClassName} style={{ x, skewX, scaleY, ...typeStyle, ...scrollerStyle }}>
         {spans}
-      </motion.div>
+      </m.div>
     </div>
   );
 }
