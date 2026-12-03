@@ -5,9 +5,9 @@
 I'm a Backend Engineer and Backend Team Lead at Plai, with 7+ years building
 web and mobile applications in JavaScript: Node.js, Express, MongoDB, React, Next.js and React Native.
 
-This repository is my interactive portfolio. It has three themes: **Terminal** (the default),
-**Motion** and **Desktop**. Link to a specific one with `?theme=terminal`, `?theme=motion` or
-`?theme=desktop`.
+This repository is my portfolio. It has two themes: **Terminal** (the default), a typeable
+terminal, and **Motion**, a dark animated page built with React Bits components, Motion
+(Framer Motion) and Lenis. Link to one with `?theme=terminal` or `?theme=motion`.
 
 ## For AI agents and crawlers
 

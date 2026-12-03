@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-12T18:05:52+00:00",
+  "title": "Design System: Manal Liaquat",
+  "extensions": {
+    "colorMeta": {
+      "void-black": {
+        "role": "neutral",
+        "displayName": "Void Black",
+        "canonical": "oklch(15.4% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(25% 0.000 0)",
+          "oklch(35% 0.000 0)",
+          "oklch(45% 0.000 0)",
+          "oklch(55% 0.000 0)",
+          "oklch(65% 0.000 0)",
+          "oklch(80% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "mist-ink": {
+        "role": "neutral",
+        "displayName": "Mist Ink",
+        "canonical": "oklch(90.7% 0.016 239)",
+        "tonalRamp": [
+          "oklch(15% 0.007 239)",
+          "oklch(25% 0.009 239)",
+          "oklch(35% 0.011 239)",
+          "oklch(45% 0.014 239)",
+          "oklch(55% 0.016 239)",
+          "oklch(65% 0.014 239)",
+          "oklch(80% 0.010 239)",
+          "oklch(95% 0.007 239)"
+        ]
+      },
+      "slate-steel": {
+        "role": "neutral",
+        "displayName": "Slate Steel",
+        "canonical": "oklch(52% 0.017 264)",
+        "tonalRamp": [
+          "oklch(15% 0.007 264)",
+          "oklch(25% 0.010 264)",
+          "oklch(35% 0.012 264)",
+          "oklch(45% 0.015 264)",
+          "oklch(55% 0.017 264)",
+          "oklch(65% 0.015 264)",
+          "oklch(80% 0.011 264)",
+          "oklch(95% 0.007 264)"
+        ]
+      },
+      "steel-mist": {
+        "role": "neutral",
+        "displayName": "Steel Mist",
+        "canonical": "oklch(83.6% 0.024 236)",
+        "tonalRamp": [
+          "oklch(15% 0.010 236)",
+          "oklch(25% 0.014 236)",
+          "oklch(35% 0.017 236)",
+          "oklch(45% 0.021 236)",
+          "oklch(55% 0.024 236)",
+          "oklch(65% 0.021 236)",
+          "oklch(80% 0.015 236)",
+          "oklch(95% 0.010 236)"
+        ]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(25% 0.000 0)",
+          "oklch(35% 0.000 0)",
+          "oklch(45% 0.000 0)",
+          "oklch(55% 0.000 0)",
+          "oklch(65% 0.000 0)",
+          "oklch(80% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "aubergine-night": {
+        "role": "primary",
+        "displayName": "Aubergine Night",
+        "canonical": "oklch(15.6% 0.071 318)",
+        "tonalRamp": [
+          "oklch(15% 0.030 318)",
+          "oklch(25% 0.040 318)",
+          "oklch(35% 0.050 318)",
+          "oklch(45% 0.061 318)",
+          "oklch(55% 0.071 318)",
+          "oklch(65% 0.061 318)",
+          "oklch(80% 0.045 318)",
+          "oklch(95% 0.030 318)"
+        ]
+      },
+      "magenta-bloom": {
+        "role": "primary",
+        "displayName": "Magenta Bloom",
+        "canonical": "oklch(53.6% 0.241 333)",
+        "tonalRamp": [
+          "oklch(15% 0.101 333)",
+          "oklch(25% 0.136 333)",
+          "oklch(35% 0.171 333)",
+          "oklch(45% 0.206 333)",
+          "oklch(55% 0.241 333)",
+          "oklch(65% 0.206 333)",
+          "oklch(80% 0.153 333)",
+          "oklch(95% 0.101 333)"
+        ]
+      },
+      "ultraviolet": {
+        "role": "secondary",
+        "displayName": "Ultraviolet",
+        "canonical": "oklch(45.9% 0.208 306)",
+        "tonalRamp": [
+          "oklch(15% 0.087 306)",
+          "oklch(25% 0.117 306)",
+          "oklch(35% 0.147 306)",
+          "oklch(45% 0.178 306)",
+          "oklch(55% 0.208 306)",
+          "oklch(65% 0.178 306)",
+          "oklch(80% 0.132 306)",
+          "oklch(95% 0.087 306)"
+        ]
+      },
+      "ember": {
+        "role": "tertiary",
+        "displayName": "Ember",
+        "canonical": "oklch(56% 0.162 44)",
+        "tonalRamp": [
+          "oklch(15% 0.068 44)",
+          "oklch(25% 0.091 44)",
+          "oklch(35% 0.115 44)",
+          "oklch(45% 0.138 44)",
+          "oklch(55% 0.162 44)",
+          "oklch(65% 0.138 44)",
+          "oklch(80% 0.103 44)",
+          "oklch(95% 0.068 44)"
+        ]
+      },
+      "silk-plum": {
+        "role": "neutral",
+        "displayName": "Silk Plum",
+        "canonical": "oklch(28% 0.089 317)",
+        "tonalRamp": [
+          "oklch(15% 0.037 317)",
+          "oklch(25% 0.050 317)",
+          "oklch(35% 0.063 317)",
+          "oklch(45% 0.076 317)",
+          "oklch(55% 0.089 317)",
+          "oklch(65% 0.076 317)",
+          "oklch(80% 0.057 317)",
+          "oklch(95% 0.037 317)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Display Hero",
+        "purpose": "The full-width hero greeting; 12.4vw stepping to 13.2 / 14.2 / 15.4vw at 640 / 768 / 1024px, uppercase, steel gradient."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Section titles, uppercase and centred; steel gradient on dark, solid void-black on the white panel."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "01, 02 index numbers in the skills list and on work cards."
+      },
+      "marquee": {
+        "displayName": "Marquee",
+        "purpose": "ScrollVelocity skill rows."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Company names on work cards, uppercase; post titles use the same weight at a smaller clamp."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Skill-group names and credential titles, uppercase."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "The About summary, centred, max 560px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Skill lists, excerpts and meta lines, usually at 60 to 70% opacity."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "Hero tagline beside the Contact button, uppercase."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text, uppercase at 0.1em; grows to 1rem at 768px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "contact-glow",
+        "value": "0 4px 4px rgba(181, 1, 167, 0.25), inset 4px 4px 12px #7721b1",
+        "purpose": "Magenta drop and violet inner bevel on the Contact button only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "purpose": "Easing for FadeIn entrances and the Contact button lift."
+      },
+      {
+        "name": "fade-in",
+        "value": "0.7s, from 30-40px below, once, 0.06-0.1s list stagger",
+        "purpose": "Default entrance for headings, rows, cards and buttons."
+      },
+      {
+        "name": "button-lift",
+        "value": "0.3s translateY(-2px) + brightness(1.12)",
+        "purpose": "Contact button hover."
+      },
+      {
+        "name": "ghost-fill",
+        "value": "0.2s ease background-color",
+        "purpose": "Ghost button hover fill."
+      },
+      {
+        "name": "magnet",
+        "value": "0.3s ease-out active / 0.6s ease-in-out release, 150px reach, strength 3",
+        "purpose": "Hero avatar pull toward a fine pointer."
+      },
+      {
+        "name": "card-stack",
+        "value": "scale 1 to 1 - 0.03 per remaining card over the stack's scroll",
+        "purpose": "Sticky work cards recede as the next one stacks over."
+      },
+      {
+        "name": "char-reveal",
+        "value": "opacity 0.2 to 1 per character, scroll range start 0.8 to end 0.2",
+        "purpose": "About summary brightening on scroll."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "Lenis lerp 0.11; anchor scrollTo 1.3s",
+        "purpose": "Page scroll and in-page anchor glides; disabled under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Contact Button",
+      "kind": "button",
+      "refersTo": "button-contact",
+      "description": "The single hot action: the four-stop gradient pill used for Contact Me and the email link.",
+      "html": "<a class=\"ds-btn-contact\" href=\"#\">Contact Me</a>",
+      "css": ".ds-btn-contact { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: 0.75rem 2rem; background: linear-gradient(123deg, #18011f 7%, #b600a8 37%, #7621b0 72%, #be4c00 100%); box-shadow: 0 4px 4px rgba(181, 1, 167, 0.25), inset 4px 4px 12px #7721b1; outline: 2px solid #fff; outline-offset: -3px; color: #fff; font-family: Kanit, sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; text-decoration: none; transition: transform 0.3s cubic-bezier(0.25, 0.1, 0.25, 1), filter 0.3s cubic-bezier(0.25, 0.1, 0.25, 1); } .ds-btn-contact:hover { transform: translateY(-2px); filter: brightness(1.12); } .ds-btn-contact:active { transform: translateY(0); } .ds-btn-contact:focus-visible { outline: 2px solid #d7e2ea; outline-offset: 4px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Hollow mist-ink pill for Verify, Read on Medium and social links.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Read on Medium</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 2px solid #d7e2ea; padding: 0.6rem 1.6rem; color: #d7e2ea; background: #0c0c0c; font-family: Kanit, sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8rem; white-space: nowrap; text-decoration: none; transition: background-color 0.2s ease; } .ds-btn-ghost:hover { background: rgba(215, 226, 234, 0.1); } .ds-btn-ghost:focus-visible { outline: 2px solid #d7e2ea; outline-offset: 4px; }"
+    },
+    {
+      "name": "Pill Navigation",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "PillNav configured dark and glass: monogram plus four section anchors, centred above the hero. Simplified stand-in; the live component is React Bits PillNav.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Sections\"><span class=\"ds-nav-logo\">ML</span><a class=\"ds-nav-item is-active\" href=\"#\">About</a><a class=\"ds-nav-item\" href=\"#\">Skills</a><a class=\"ds-nav-item\" href=\"#\">Work</a><a class=\"ds-nav-item\" href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav { display: inline-flex; align-items: center; gap: 4px; padding: 6px; border-radius: 999px; background: rgba(38, 35, 46, 0.66); backdrop-filter: blur(20px) saturate(1.6); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 22px 44px -20px rgba(0, 0, 0, 0.8); font-family: Kanit, sans-serif; } .ds-nav-logo { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #d7e2ea; color: #0c0c0c; font-weight: 900; font-size: 13px; } .ds-nav-item { padding: 8px 16px; border-radius: 999px; color: rgba(244, 244, 245, 0.64); text-decoration: none; font-size: 0.9rem; transition: color 0.2s ease, background 0.2s ease; } .ds-nav-item:hover { color: #f4f4f5; background: rgba(255, 255, 255, 0.06); } .ds-nav-item.is-active { background: linear-gradient(180deg, #ffffff 0%, #ebebf0 100%); color: #121016; } .ds-nav-item:focus-visible { outline: 2px solid #d7e2ea; outline-offset: 2px; }"
+    },
+    {
+      "name": "Gradient Heading",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Kanit 900 uppercase display title filled with the steel gradient; the brand's signature type treatment on the dark stage.",
+      "html": "<div class=\"ds-stage\"><h2 class=\"ds-heading\">About me</h2></div>",
+      "css": ".ds-stage { background: #0c0c0c; padding: 2rem 1.25rem; } .ds-heading { margin: 0; font-family: Kanit, sans-serif; font-weight: 900; text-transform: uppercase; line-height: 1; letter-spacing: -0.025em; text-align: center; font-size: clamp(3rem, 12vw, 160px); background: linear-gradient(180deg, #646973 0%, #bbccd7 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }"
+    },
+    {
+      "name": "Work Card",
+      "kind": "card",
+      "refersTo": "card-work",
+      "description": "Outlined black card with numeral, dates, company, role, white logo tile and highlight chips; sticks and stacks on scroll.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-top\"><span class=\"ds-card-num\">01</span><div class=\"ds-card-title\"><p class=\"ds-card-cat\">2023 – Present</p><h3>Plai</h3><p class=\"ds-card-role\">Backend Team Lead</p></div><span class=\"ds-card-logo\"></span></div><ul class=\"ds-chips\"><li>Node.js APIs</li><li>Team lead</li></ul></article>",
+      "css": ".ds-card { border-radius: 40px; border: 2px solid #d7e2ea; background: #0c0c0c; color: #d7e2ea; padding: 1.5rem; font-family: Kanit, sans-serif; display: flex; flex-direction: column; gap: 2rem; transition: border-color 0.3s ease; } .ds-card:hover { border-color: #bbccd7; } .ds-card-top { display: flex; align-items: flex-start; gap: 1.5rem; } .ds-card-num { font-weight: 900; font-size: 4rem; line-height: 0.9; } .ds-card-title { flex: 1; min-width: 0; padding-top: 0.6rem; } .ds-card-title p, .ds-card-title h3 { margin: 0; } .ds-card-cat { color: #bbccd7; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.85rem; } .ds-card-title h3 { font-weight: 700; text-transform: uppercase; line-height: 1; font-size: 2.4rem; margin: 0.4rem 0; } .ds-card-role { font-weight: 300; font-size: 1.1rem; } .ds-card-logo { width: 72px; height: 72px; border-radius: 24px; background: #fff; flex-shrink: 0; } .ds-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; } .ds-chips li { border-radius: 999px; border: 2px solid rgba(215, 226, 234, 0.35); padding: 0.55rem 1.2rem; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.8rem; }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static highlight pill on work cards.",
+      "html": "<div class=\"ds-chip-wrap\"><span class=\"ds-chip\">Laravel</span><span class=\"ds-chip\">REST APIs</span></div>",
+      "css": ".ds-chip-wrap { display: flex; gap: 10px; flex-wrap: wrap; background: #0c0c0c; padding: 1rem; } .ds-chip { border-radius: 999px; border: 2px solid rgba(215, 226, 234, 0.35); padding: 0.55rem 1.2rem; color: #d7e2ea; font-family: Kanit, sans-serif; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.8rem; }"
+    },
+    {
+      "name": "Post Card",
+      "kind": "card",
+      "refersTo": "card-post",
+      "description": "Writing card with a softer 35% outline, 700 uppercase title, 300 excerpt and a ghost link.",
+      "html": "<article class=\"ds-post\"><h3>Article title</h3><p>A short excerpt of the Medium article.</p><a class=\"ds-post-link\" href=\"#\">Read on Medium</a></article>",
+      "css": ".ds-post { border-radius: 40px; border: 2px solid rgba(215, 226, 234, 0.35); background: #0c0c0c; color: #d7e2ea; padding: clamp(1.5rem, 3vw, 2.5rem); min-height: 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; font-family: Kanit, sans-serif; } .ds-post h3 { margin: 0; font-weight: 700; text-transform: uppercase; line-height: 1.05; font-size: clamp(1.6rem, 3.4vw, 2.8rem); } .ds-post p { margin: 0 0 auto; font-weight: 300; opacity: 0.7; line-height: 1.6; } .ds-post-link { border-radius: 999px; border: 2px solid #d7e2ea; padding: 0.6rem 1.6rem; color: #d7e2ea; text-decoration: none; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8rem; font-weight: 500; transition: background-color 0.2s ease; } .ds-post-link:hover { background: rgba(215, 226, 234, 0.1); } .ds-post-link:focus-visible { outline: 2px solid #d7e2ea; outline-offset: 4px; }"
+    },
+    {
+      "name": "Skills Panel Row",
+      "kind": "custom",
+      "refersTo": "panel-light",
+      "description": "The white sheet's numbered list row: black 900 numeral, 500 uppercase group name, 300 item list.",
+      "html": "<ol class=\"ds-panel\"><li class=\"ds-row\"><span class=\"ds-row-num\">01</span><div><h3>Backend</h3><p>PHP, Laravel, Node.js, MySQL</p></div></li></ol>",
+      "css": ".ds-panel { list-style: none; margin: 0; padding: 3rem 1.25rem; background: #fff; color: #0c0c0c; border-radius: 40px 40px 0 0; font-family: Kanit, sans-serif; } .ds-row { display: flex; align-items: flex-start; gap: 2rem; padding: 2rem 0; border-top: 1px solid rgba(12, 12, 12, 0.15); border-bottom: 1px solid rgba(12, 12, 12, 0.15); } .ds-row-num { font-weight: 900; font-size: 4rem; line-height: 0.9; } .ds-row h3 { margin: 0; font-weight: 500; text-transform: uppercase; font-size: 1.6rem; padding-top: 0.4em; } .ds-row p { margin: 0.4rem 0 0; font-weight: 300; line-height: 1.625; opacity: 0.6; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Midnight Showreel",
+    "overview": "The Motion theme is a creator's showreel cut for the dark: one near-black stage (void-black), cool mist-coloured text, and enormous uppercase Kanit that fills the viewport edge to edge. It follows the MotionSites \"3D Creator portfolio\" brief the user supplied (recorded in PRODUCT.md under Brand Commitments) and is written in plain CSS in `src/themes/motion/motion.css`, scoped under `.mt-root`. The page reads as a sequence of reels: hero, skills marquee, about, a white numbered skills panel, sticky stacking work cards, credentials and writing, contact.\n\nColour is held back to two moments. The headings carry a cool steel gradient that fades from slate to mist, and the Contact action carries a hot four-stop gradient from aubergine through magenta and ultraviolet to ember. Everything else is ink on black, or black on white inside the skills panel. Density is low and type is the main visual material; there is no illustration system, only the photographic avatar, employer logos on white tiles, and the React Bits effects (Silk, Lanyard, ProfileCard) that add depth.\n\nMotion is constant but never required: content fades up as it enters, paragraphs brighten character by character on scroll, work cards scale back as the next one stacks over them, and Lenis smooths the scroll. Every effect has a `prefers-reduced-motion` path, and the native cursor stays visible under the TargetCursor brackets.\n\nThe site ships a second theme, **Terminal** (the default), with its own styles in `src/themes/terminal/terminal.css`. It is not covered by this document; the tokens below describe the Motion theme only.",
+    "keyCharacteristics": [
+      "One typeface, Kanit, from 300 to 900, with 900 uppercase at viewport scale for display.",
+      "Gradient display text (#646973 to #bbccd7, 180deg) as a deliberate brand commitment.",
+      "A single hot gradient reserved for the Contact action.",
+      "Very large radii (40px rising to 60px) and full pills; nothing square.",
+      "Scroll-linked motion with a reduced-motion fallback for every effect."
+    ],
+    "rules": [
+      {
+        "name": "The Steel Gradient Rule",
+        "body": "Display headings on the dark stage are filled with `linear-gradient(180deg, #646973 0%, #bbccd7 100%)` clipped to the text. This is a brand commitment from the supplied brief, not decoration to be removed. Headings on the white skills panel are solid void-black instead.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Hot Gradient Rule",
+        "body": "The aubergine, magenta, ultraviolet, ember gradient (123deg, stops at 7 / 37 / 72 / 100%) belongs to the Contact action. Its only other appearances are echoes of it: the Lanyard badge header, the selection colour and the spotlight tint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight Is the Hierarchy Rule",
+        "body": "Kanit is the only family. Steps are made with weight (300 / 500 / 700 / 900), case and size, never with a second typeface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uppercase Display Rule",
+        "body": "Everything at 700 and above is uppercase. Running text (About, skill lists, excerpts) stays in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Outline Not Shadow Rule",
+        "body": "Cards and posts separate from the black ground with a 2px border (solid mist-ink on work cards, 35% mist-ink on posts and chips), never a drop shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set every dark-stage display heading in Kanit 900 uppercase with the Steel Gradient (#646973 to #bbccd7, 180deg).",
+      "**Do** use the Contact gradient button for the contact action and nothing else.",
+      "**Do** round containers at 40px, stepping to 50px at 640px and 60px at 768px; use full pills for actions and chips.",
+      "**Do** give every motion effect a `prefers-reduced-motion` path that leaves the content fully visible and static.",
+      "**Do** keep the native cursor visible when TargetCursor is active.",
+      "**Do** keep logos on white tiles (24px or 14px radius) so they read on the black stage."
+    ],
+    "donts": [
+      "**Don't** add a second typeface; Kanit carries every role.",
+      "**Don't** introduce hues beyond the gradient stops; new emphasis comes from weight, scale or the steel gradient.",
+      "**Don't** put the steel gradient on the white skills panel; headings there are solid void-black.",
+      "**Don't** separate cards from the ground with drop shadows; use the 2px outline.",
+      "**Don't** use square or small-radius containers."
+    ]
+  }
+}

@@ -4,12 +4,16 @@ import {
   socials,
   experience,
   skillGroups,
+  coreSkills,
   certifications,
   blogs
 } from "../../data/portfolio";
 import useReducedMotion from "../../hooks/useReducedMotion";
 import useReveal from "../../hooks/useReveal";
 import {COMMAND_NAMES, runCommand} from "./commands.jsx";
+import "@fontsource/jetbrains-mono/latin-400.css";
+import "@fontsource/jetbrains-mono/latin-600.css";
+import "@fontsource/jetbrains-mono/latin-700.css";
 import "./terminal.css";
 
 const PROMPT = `${profile.handle}@portfolio:~$`;
@@ -246,6 +250,16 @@ export default function TerminalTheme({onThemeChange}) {
             <span className="t-accent">$</span> ls ~/skills
           </h2>
           <div className="t-skills">
+            <div className="t-card t-card-core" data-reveal>
+              <div className="t-yellow">core/</div>
+              <div className="t-chips">
+                {coreSkills.map(s => (
+                  <span key={s} className="t-chip t-chip-core">
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
             {skillGroups.map(g => (
               <div key={g.group} className="t-card" data-reveal>
                 <div className="t-yellow">{g.group.toLowerCase()}/</div>

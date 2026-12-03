@@ -1,4 +1,4 @@
-// Single source of content for every theme.
+// Single source of content for the site and the build-time SEO files.
 
 export const profile = {
   name: "Manal Liaquat",
@@ -63,6 +63,7 @@ export const experience = [
     logo: "/img/plai.png",
     start: "Jan 2024",
     end: "Present",
+    lines: ["backend"],
     highlights: ["Backend Team Lead", "Backend application engineering"]
   },
   {
@@ -71,6 +72,7 @@ export const experience = [
     logo: "/img/insuranceMarket.png",
     start: "Sep 2021",
     end: "Dec 2023",
+    lines: ["frontend", "backend"],
     highlights: [
       "Web application development",
       "Backend application development"
@@ -82,6 +84,7 @@ export const experience = [
     logo: "/img/digitalMarknAdsPlan.webp",
     start: "Jun 2020",
     end: "Aug 2021",
+    lines: ["frontend"],
     highlights: ["Web application development"]
   },
   {
@@ -90,6 +93,7 @@ export const experience = [
     logo: "/img/systemsAvenue.webp",
     start: "Mar 2019",
     end: "Jun 2020",
+    lines: ["frontend", "mobile"],
     highlights: [
       "Senior mobile application developer",
       "Web application development"
@@ -97,17 +101,144 @@ export const experience = [
   }
 ];
 
+// The network map's lines. Each experience entry lists the lines it ran on,
+// taken from its highlights.
+export const lines = [
+  {id: "backend", name: "Backend", letter: "B"},
+  {id: "frontend", name: "Frontend", letter: "F"},
+  {id: "mobile", name: "Mobile", letter: "M"},
+  {id: "tooling", name: "Tooling", letter: "T"}
+];
+
+// The headline row: what Manal leads with.
+export const coreSkills = [
+  "TypeScript",
+  "React",
+  "React Native",
+  "Node.js",
+  "Firebase / GCP",
+  "Ads APIs (Meta, Google, LinkedIn)",
+  "AI / LLM integration"
+];
+
 export const skillGroups = [
   {
-    group: "Backend",
-    items: ["Node.js", "Express", "MongoDB", "REST APIs", "Firebase", "Python"]
+    group: "Languages",
+    items: [
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "Sass",
+      "SQL (BigQuery)"
+    ]
   },
   {
     group: "Frontend",
-    items: ["React", "Next.js", "JavaScript", "HTML5", "CSS3", "PWA"]
+    items: [
+      "React",
+      "Next.js",
+      "React Query (TanStack)",
+      "Tailwind CSS",
+      "Vite",
+      "Material UI",
+      "Headless UI",
+      "Bootstrap",
+      "Chart.js",
+      "PWA",
+      "In-browser PDF generation (canvas, non-Latin text and currencies)",
+      "Internationalization (react-intl / FormatJS)"
+    ]
   },
-  {group: "Mobile", items: ["React Native"]},
-  {group: "Tooling", items: ["npm", "Git", "Google Ads Scripts"]}
+  {
+    group: "Mobile",
+    items: [
+      "React Native",
+      "React Navigation",
+      "React Native Firebase (Auth, Firestore, push notifications, Remote Config)",
+      "Google and Apple sign-in"
+    ]
+  },
+  {
+    group: "Backend & APIs",
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST API design",
+      "MongoDB",
+      "Background jobs, retries and crash recovery (Google Cloud Tasks)",
+      "Input validation (Joi, Zod)",
+      "MCP servers (Model Context Protocol)"
+    ]
+  },
+  {
+    group: "Cloud & Firebase",
+    items: [
+      "Google Cloud Platform",
+      "Firebase (Auth, Firestore, Cloud Functions, Hosting, Storage)",
+      "BigQuery",
+      "Cloudflare Workers",
+      "Terraform"
+    ]
+  },
+  {
+    group: "Ad-tech & integrations",
+    items: [
+      "Meta Marketing API",
+      "Google Ads API",
+      "Google Ads Scripts",
+      "LinkedIn Marketing API",
+      "Google Analytics Data API",
+      "Stripe and Stripe Connect",
+      "Shopify",
+      "HubSpot",
+      "Algolia"
+    ]
+  },
+  {
+    group: "AI / LLM",
+    items: [
+      "OpenAI API and Agents SDK",
+      "Google Gemini API",
+      "AI agents and prompt engineering",
+      "Unsloth"
+    ]
+  },
+  {
+    group: "Security & auth",
+    items: [
+      "Firebase Authentication and route guards",
+      "JWT",
+      "OAuth 2.0",
+      "Login-link and signup flow hardening",
+      "Dependency vulnerability scanning and CVE triage"
+    ]
+  },
+  {
+    group: "Testing & quality",
+    items: [
+      "Jest",
+      "React Testing Library",
+      "Playwright",
+      "Detox",
+      "ESLint",
+      "Prettier",
+      "Husky"
+    ]
+  },
+  {
+    group: "Tools & practices",
+    items: [
+      "Git and GitHub",
+      "Sentry",
+      "CI/CD",
+      "Monorepos",
+      "npm",
+      "Agile (Jira)",
+      "AI-assisted development (Claude Code, Cursor)"
+    ]
+  }
 ];
 
 export const allSkills = skillGroups.flatMap(g => g.items);
@@ -117,7 +248,9 @@ export const certifications = [
     title: "React Nanodegree",
     issuer: "Udacity",
     image: "/img/udacity.png",
-    url: "https://confirm.udacity.com/KHYFX7KF"
+    url: "https://confirm.udacity.com/KHYFX7KF",
+    // screenshot of the verification page, shown on hover
+    preview: "/img/certs/udacity-react.webp"
   },
   {
     title: "PWA Web App Developer",
@@ -133,13 +266,17 @@ export const certifications = [
     title: "Legacy Front End",
     issuer: "freeCodeCamp",
     image: "/img/freecodecamp.webp",
-    url: "https://www.freecodecamp.org/certification/manalliaquat/legacy-front-end"
+    url: "https://www.freecodecamp.org/certification/manalliaquat/legacy-front-end",
+    // screenshot of the verification page, shown on hover
+    preview: "/img/certs/fcc-legacy-front-end.webp"
   },
   {
     title: "JavaScript Algorithms & Data Structures",
     issuer: "freeCodeCamp",
     image: "/img/freecodecamp.webp",
-    url: "https://www.freecodecamp.org/certification/manalliaquat/javascript-algorithms-and-data-structures"
+    url: "https://www.freecodecamp.org/certification/manalliaquat/javascript-algorithms-and-data-structures",
+    // screenshot of the verification page, shown on hover
+    preview: "/img/certs/fcc-javascript-algorithms.webp"
   },
   {
     title: "Financial Literacy Training Program",

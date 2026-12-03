@@ -3,16 +3,15 @@ import ThemeSwitcher from "./components/ThemeSwitcher.jsx";
 
 export const THEMES = [
   {id: "terminal", label: "Terminal"},
-  {id: "motion", label: "Motion"},
-  {id: "desktop", label: "Desktop"}
+  {id: "motion", label: "Motion"}
 ];
 
 const DEFAULT_THEME = "terminal";
 
+// Each theme is its own chunk, so a visit only downloads the one it shows.
 const loaders = {
   terminal: lazy(() => import("./themes/terminal/TerminalTheme.jsx")),
-  motion: lazy(() => import("./themes/motion/MotionTheme.jsx")),
-  desktop: lazy(() => import("./themes/desktop/DesktopTheme.jsx"))
+  motion: lazy(() => import("./themes/motion/MotionTheme.jsx"))
 };
 
 function pickInitialTheme() {
@@ -26,7 +25,8 @@ export default function App() {
   const changeTheme = useCallback(next => {
     if (!loaders[next]) return;
     const url = new URL(window.location.href);
-    url.searchParams.set("theme", next);
+    if (next === DEFAULT_THEME) url.searchParams.delete("theme");
+    else url.searchParams.set("theme", next);
     window.history.replaceState(null, "", url);
     setTheme(next);
     window.scrollTo(0, 0);

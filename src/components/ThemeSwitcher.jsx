@@ -1,4 +1,5 @@
 import React from "react";
+import "@fontsource/jetbrains-mono/latin-400.css";
 import "./ThemeSwitcher.css";
 
 export default function ThemeSwitcher({themes, current, onChange}) {

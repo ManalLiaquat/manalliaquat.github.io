@@ -4,11 +4,12 @@ import {
   socials,
   experience,
   skillGroups,
+  coreSkills,
   certifications,
   blogs
 } from "../../data/portfolio";
 
-const THEME_IDS = ["terminal", "motion", "desktop"];
+const THEME_IDS = ["terminal", "motion"];
 
 export const COMMANDS = {
   help: "list available commands",
@@ -19,7 +20,7 @@ export const COMMANDS = {
   blog: "articles on Medium",
   contact: "how to reach me",
   socials: "all profiles",
-  theme: "switch theme: theme <terminal|motion|desktop>",
+  theme: "switch theme: theme <terminal|motion>",
   goto: "scroll to a section: goto <experience|skills|certs|blog|contact>",
   clear: "clear the screen"
 };
@@ -89,10 +90,12 @@ export function runCommand(raw, ctx) {
       return {
         output: (
           <div className="t-grid">
+            <span className="t-yellow">core/</span>
+            <span className="t-bold">{coreSkills.join(" · ")}</span>
             {skillGroups.map(g => (
               <React.Fragment key={g.group}>
                 <span className="t-yellow">{g.group.toLowerCase()}/</span>
-                <span>{g.items.join("  ")}</span>
+                <span>{g.items.join(" · ")}</span>
               </React.Fragment>
             ))}
           </div>
