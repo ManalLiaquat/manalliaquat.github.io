@@ -10,7 +10,11 @@ export const profile = {
     "Full stack JavaScript engineer with 7+ years building web and mobile applications. These days I lead the backend team at Plai, designing APIs and services in Node.js. Before that I shipped React, Next.js and React Native apps for insurance, marketing and agency clients.",
   email: "m.manalliaquat@gmail.com",
   siteUrl: "https://manalliaquat.github.io/",
+  // Absolute GitHub URL for structured data; the self-hosted copies below are
+  // what the pages display (GitHub serves a ~770 KB PNG via a cross-origin redirect).
   avatar: "https://github.com/manalliaquat.png",
+  photo: "/img/avatar.webp",
+  photoSmall: "/img/avatar-96.webp",
   twitter: "@manalliaquat",
   seoTitle:
     "Manal Liaquat — Backend Engineer & Team Lead (Node.js, React, React Native)",
@@ -60,7 +64,7 @@ export const experience = [
   {
     role: "Backend Engineer",
     company: "Plai",
-    logo: "/img/plai.png",
+    logo: "/img/plai.webp",
     start: "Jan 2024",
     end: "Present",
     lines: ["backend"],
@@ -69,7 +73,7 @@ export const experience = [
   {
     role: "Software Engineer",
     company: "Insurance Market",
-    logo: "/img/insuranceMarket.png",
+    logo: "/img/insuranceMarket.webp",
     start: "Sep 2021",
     end: "Dec 2023",
     lines: ["frontend", "backend"],
@@ -247,7 +251,7 @@ export const certifications = [
   {
     title: "React Nanodegree",
     issuer: "Udacity",
-    image: "/img/udacity.png",
+    image: "/img/udacity.webp",
     url: "https://confirm.udacity.com/KHYFX7KF",
     // screenshot of the verification page, shown on hover
     preview: "/img/certs/udacity-react.webp"
@@ -281,7 +285,7 @@ export const certifications = [
   {
     title: "Financial Literacy Training Program",
     issuer: "NIBAF Pakistan",
-    image: "/img/nibafPak.png"
+    image: "/img/nibafPak.webp"
   }
 ];
 
