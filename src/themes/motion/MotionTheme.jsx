@@ -52,7 +52,6 @@ function useWide() {
 
 const MAIL = `mailto:${profile.email}`;
 const firstName = profile.name.split(" ")[0];
-const avatar = `${profile.avatar}?size=640`;
 const handle = profile.handle === "manal" ? "manalliaquat" : profile.handle;
 
 const NAV_ITEMS = [
@@ -98,10 +97,12 @@ function Hero() {
           <Magnet padding={150} strength={3}>
             <img
               className="mt-avatar"
-              src={avatar}
+              src={profile.photo}
               alt={`Portrait of ${profile.name}`}
               width="520"
               height="520"
+              fetchpriority="high"
+              decoding="async"
             />
           </Magnet>
         </FadeIn>
@@ -372,8 +373,8 @@ function Contact() {
       <div className="mt-contact-grid">
         <FadeIn y={30} className="mt-profile">
           <ProfileCard
-            avatarUrl={avatar}
-            miniAvatarUrl={avatar}
+            avatarUrl={profile.photo}
+            miniAvatarUrl={profile.photoSmall}
             name={profile.name}
             title={profile.currentTitle}
             handle={handle}

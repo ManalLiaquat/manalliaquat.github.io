@@ -14,9 +14,27 @@ const loaders = {
   motion: lazy(() => import("./themes/motion/MotionTheme.jsx"))
 };
 
+// The Motion hero portrait is its LCP image; start fetching it alongside the
+// theme chunk instead of after it.
+const PRELOAD_IMAGE = {motion: "/img/avatar.webp"};
+
+function preloadThemeImage(theme) {
+  const href = PRELOAD_IMAGE[theme];
+  if (!href || document.querySelector(`link[rel="preload"][href="${href}"]`))
+    return;
+  const link = document.createElement("link");
+  link.rel = "preload";
+  link.as = "image";
+  link.href = href;
+  link.setAttribute("fetchpriority", "high");
+  document.head.appendChild(link);
+}
+
 function pickInitialTheme() {
   const requested = new URLSearchParams(window.location.search).get("theme");
-  return loaders[requested] ? requested : DEFAULT_THEME;
+  const theme = loaders[requested] ? requested : DEFAULT_THEME;
+  preloadThemeImage(theme);
+  return theme;
 }
 
 export default function App() {

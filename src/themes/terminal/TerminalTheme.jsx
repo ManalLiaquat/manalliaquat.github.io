@@ -221,6 +221,9 @@ export default function TerminalTheme({onThemeChange}) {
 
   return (
     <div className="term-theme" ref={rootRef}>
+      <a className="t-skip" href="#t-main">
+        Skip to content
+      </a>
       <header className="t-hero">
         <div className="t-hero-copy">
           <p className="t-kicker">// {profile.currentTitle}</p>
@@ -237,7 +240,7 @@ export default function TerminalTheme({onThemeChange}) {
         <Terminal onThemeChange={onThemeChange} scrollTo={scrollTo} />
       </header>
 
-      <main>
+      <main id="t-main" tabIndex={-1}>
         <section id="t-experience" className="t-section">
           <h2 data-reveal>
             <span className="t-accent">$</span> cat experience.log
